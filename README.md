@@ -1,21 +1,10 @@
-### Hi there 👋
+### Hi, I'm Rocío 👋
 
-<!--
-**rochijacob/rochijacob** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build web products, automations and AI agents that reduce manual work. Self-taught developer turned Project Leader, now PM in BI, Automation & AI. Buenos Aires · remote · open to freelance.
 
-Here are some ideas to get you started:
+**Built:** a gym app with 500K+ downloads · an event SaaS with 15K+ users on three continents · a checkout handling 300+ payments a day
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:** React · React Native · TypeScript · Node · Python · SQL · AWS · n8n · Power Automate
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=rochijacob&count_private=true)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rochijacob&layout=compact&angs_count=8)](https://github.com/rochijacob/github-readme-stats)
+[Portfolio](https://rochijacob.github.io/portfolio_rj/) · [LinkedIn](https://www.linkedin.com/in/rocio-jacob-7b72a4159/) · [Email](mailto:rochijacob@gmail.com)
 
